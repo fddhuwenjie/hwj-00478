@@ -1,0 +1,38 @@
+syntax = "proto3";
+
+message GetUserRequest {
+    int32 user_id = 1;
+}
+
+message GetUserResponse {
+    int32 id = 1;
+    string name = 2;
+    string email = 3;
+}
+
+message CreateUserRequest {
+    string name = 1;
+    string email = 2;
+}
+
+message CreateUserResponse {
+    int32 id = 1;
+    bool success = 2;
+}
+
+message ListUsersRequest {
+    int32 page = 1;
+    int32 page_size = 2;
+}
+
+message UserStreamUpdate {
+    int32 user_id = 1;
+    string update_type = 2;
+}
+
+service UserService {
+    rpc GetUser(GetUserRequest) returns (GetUserResponse);
+    rpc CreateUser(CreateUserRequest) returns (CreateUserResponse);
+    rpc ListUsers(ListUsersRequest) returns (stream GetUserResponse);
+    rpc StreamUpdates(stream UserStreamUpdate) returns (stream GetUserResponse);
+}

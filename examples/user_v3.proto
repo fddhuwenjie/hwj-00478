@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+message UserV3 {
+    reserved 2, 15, 9 to 11;
+    reserved "foo", "bar";
+
+    int32 id = 1;
+    string name = 3;
+    string email = 4;
+    bool is_active = 5;
+    double score = 6;
+
+    map<string, string> metadata = 7;
+
+    oneof contact {
+        string phone = 8;
+        string address = 12;
+    }
+
+    repeated string tags = 13;
+}

@@ -1,0 +1,13 @@
+{
+    "id": 42,
+    "name": "Alice",
+    "email": "alice@example.com",
+    "is_active": true,
+    "score": 95.5,
+    "metadata": {
+        "role": "admin",
+        "department": "engineering"
+    },
+    "phone": "123-456-7890",
+    "tags": ["vip", "premium", "early-adopter"]
+}
