@@ -1,0 +1,32 @@
+syntax = "proto2";
+
+enum PhoneType {
+    MOBILE = 0;
+    HOME = 1;
+    WORK = 2;
+}
+
+enum Status {
+    UNKNOWN = 0;
+    ACTIVE = 1;
+    INACTIVE = 2;
+    SUSPENDED = 3;
+}
+
+message PhoneNumber {
+    required string number = 1;
+    optional PhoneType type = 2 [default = MOBILE];
+}
+
+message Contact {
+    required int32 id = 1;
+    required string name = 2;
+    optional string email = 3;
+    repeated PhoneNumber phones = 4;
+    optional Status status = 5 [default = ACTIVE];
+    repeated string tags = 6;
+    optional bytes avatar = 7;
+    optional fixed32 flags = 8;
+    optional fixed64 timestamp = 9;
+    repeated int32 scores = 10 [packed = true];
+}

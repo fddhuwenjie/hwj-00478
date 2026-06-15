@@ -1,0 +1,16 @@
+syntax = "proto2";
+
+message Address {
+    required string street = 1;
+    required string city = 2;
+    optional string zip = 3;
+}
+
+message Order {
+    required int32 order_id = 1;
+    required string customer_name = 2;
+    optional Address shipping_address = 3;
+    optional Address billing_address = 4;
+    optional float total_amount = 5;
+    optional bool paid = 6 [default = false];
+}

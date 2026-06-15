@@ -1,0 +1,11 @@
+{
+    "id": 8,
+    "name": "Diana",
+    "email": "diana@example.com",
+    "phones": [
+        {"number": "555-0303", "type": "MOBILE"}
+    ],
+    "status": "INACTIVE",
+    "tags": ["new-user"],
+    "scores": [65, 70]
+}

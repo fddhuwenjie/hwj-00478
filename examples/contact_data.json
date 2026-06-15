@@ -1,0 +1,15 @@
+{
+    "id": 7,
+    "name": "Charlie",
+    "email": "charlie@example.com",
+    "phones": [
+        {"number": "555-0101", "type": "HOME"},
+        {"number": "555-0202", "type": "WORK"}
+    ],
+    "status": "ACTIVE",
+    "tags": ["vip", "premium", "early-adopter"],
+    "avatar": "iVBORw0KGgo=",
+    "flags": 255,
+    "timestamp": 1700000000,
+    "scores": [98, 87, 92, 100]
+}
